@@ -7,7 +7,10 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "api": "json-server --watch db.json --port 3001",
+    "start": "concurrently -n API,APP -c cyan,green \"npm:api\" \"npm:dev\"",
+    "reset": "node -e \"require('fs').copyFileSync('db.seed.json','db.json'); console.log('db.json restored from db.seed.json')\""
   },
   "dependencies": {
     "axios": "^1.22.0",
