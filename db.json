@@ -1,0 +1,161 @@
+{
+  "profile": {
+    "id": 1,
+    "name": "Mohamed Mamdouh",
+    "email": "mohamed.mamdouh@example.com",
+    "studentId": "20210045",
+    "major": "Computer Science",
+    "bio": "Third-year Computer Science student. Interested in web development and interface design.",
+    "theme": "light"
+  },
+  "courses": [
+    {
+      "id": 1,
+      "name": "Human Computer Interaction",
+      "code": "CS 421",
+      "instructor": "Dr. Sara Adel",
+      "description": "Usability principles, interface design patterns and evaluation methods.",
+      "createdAt": "2026-11-02T09:00:00.000Z",
+      "updatedAt": "2026-11-20T10:15:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Web Development",
+      "code": "CS 330",
+      "instructor": "Dr. Ahmed Kamal",
+      "description": "Modern JavaScript, React and building single page applications.",
+      "createdAt": "2026-11-02T09:05:00.000Z",
+      "updatedAt": "2026-11-28T08:40:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Database Systems",
+      "code": "CS 350",
+      "instructor": "Dr. Mona Hassan",
+      "description": "Relational modelling, SQL, normalization and transactions.",
+      "createdAt": "2026-11-03T11:30:00.000Z",
+      "updatedAt": "2026-11-25T13:10:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "Embedded Systems",
+      "code": "CS 410",
+      "instructor": "Dr. Khaled Fathy",
+      "description": "Microcontrollers, sensors and real time control with Arduino.",
+      "createdAt": "2026-11-03T11:35:00.000Z",
+      "updatedAt": "2026-11-30T09:00:00.000Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Campus Flow project brief review",
+      "description": "Read the instructor brief with the team and split the requirements.",
+      "courseId": 2,
+      "dueDate": "2026-12-09",
+      "priority": "Medium",
+      "status": "In Progress",
+      "createdAt": "2026-11-28T09:00:00.000Z",
+      "updatedAt": "2026-12-07T11:20:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Usability test report",
+      "description": "Run a usability test with five students and write the findings.",
+      "courseId": 1,
+      "dueDate": "2026-12-12",
+      "priority": "High",
+      "status": "To Do",
+      "createdAt": "2026-11-29T10:00:00.000Z",
+      "updatedAt": "2026-12-04T08:10:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Dashboard wireframes",
+      "description": "Low fidelity wireframes for the dashboard and the course pages.",
+      "courseId": 1,
+      "dueDate": "2026-12-05",
+      "priority": "High",
+      "status": "In Progress",
+      "createdAt": "2026-11-20T12:00:00.000Z",
+      "updatedAt": "2026-12-06T19:45:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "SQL joins practice sheet",
+      "description": "Solve the joins and subqueries sheet before the lab.",
+      "courseId": 3,
+      "dueDate": "2026-12-08",
+      "priority": "Low",
+      "status": "Completed",
+      "createdAt": "2026-12-01T09:15:00.000Z",
+      "updatedAt": "2026-12-07T09:05:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Normalization assignment",
+      "description": "Normalize the given schema up to third normal form and justify each step.",
+      "courseId": 3,
+      "dueDate": "2026-12-15",
+      "priority": "Medium",
+      "status": "To Do",
+      "createdAt": "2026-12-02T14:00:00.000Z",
+      "updatedAt": "2026-12-03T14:30:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Greenhouse roof circuit",
+      "description": "Wire the Arduino circuit in Tinkercad and test the temperature threshold.",
+      "courseId": 4,
+      "dueDate": "2026-12-15",
+      "priority": "High",
+      "status": "In Progress",
+      "createdAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-07T08:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Arduino sensor report",
+      "description": "Short report on the TMP36 and LDR sensors and how they are read.",
+      "courseId": 4,
+      "dueDate": "2026-12-20",
+      "priority": "Medium",
+      "status": "To Do",
+      "createdAt": "2026-12-02T11:45:00.000Z",
+      "updatedAt": "2026-12-02T12:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "title": "React Router practice",
+      "description": "Build nested routes and a dynamic course page to practise useParams.",
+      "courseId": 2,
+      "dueDate": "2026-12-10",
+      "priority": "Medium",
+      "status": "Completed",
+      "createdAt": "2026-11-30T16:00:00.000Z",
+      "updatedAt": "2026-12-06T22:15:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Axios CRUD demo",
+      "description": "Connect the task list to the mock API with GET, POST, PUT, PATCH and DELETE.",
+      "courseId": 2,
+      "dueDate": "2026-12-18",
+      "priority": "High",
+      "status": "To Do",
+      "createdAt": "2026-12-03T10:20:00.000Z",
+      "updatedAt": "2026-12-05T16:40:00.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Heuristic evaluation",
+      "description": "Evaluate a mobile app against Nielsen's ten heuristics in pairs.",
+      "courseId": 1,
+      "dueDate": "2026-12-22",
+      "priority": "Low",
+      "status": "Completed",
+      "createdAt": "2026-11-25T09:30:00.000Z",
+      "updatedAt": "2026-12-01T10:25:00.000Z"
+    }
+  ]
+}
